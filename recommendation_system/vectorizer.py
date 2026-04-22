@@ -6,10 +6,12 @@ def create_feature(df):
     df['Title'] = df['Title'].fillna('')
     df['Genre'] = df['Genre'].fillna('')
     df['Description'] = df['Description'].fillna('')
+    df['Rating (1-5)'] = df['Rating (1-5)'].fillna(0).astype(str)
     df['features'] = (
         df['Title'] + " " +
         df['Genre'] + ' ' +
-        df['Description']
+        df['Description'] + ' ' +
+        df['Rating (1-5)']
     )
 
     df["features"] = df["features"].str.lower()

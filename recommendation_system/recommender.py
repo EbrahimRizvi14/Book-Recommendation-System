@@ -26,5 +26,5 @@ if __name__ == "__main__":
     recommendations = recommend(title, df, cosine_sim)
     recom = ''
     for i in recommendations:
-        recom += i + "\n"
+        recom += i + ", "
     print(f"Recommendations for '{title}': {recom}")
