@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Recommendation System</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <main class="page">
+        <section class="hero">
+            <p class="eyebrow">Book Discovery</p>
+            <h1>Find your next favorite read.</h1>
+            <p class="subtitle">
+                Type a book title from your dataset and get similar recommendations instantly.
+            </p>
+        </section>
+
+        <section class="panel">
+            <form id="recommendation-form" class="search-form">
+                <label for="title" class="label">Book title</label>
+                <div class="search-row">
+                    <input
+                        id="title"
+                        name="title"
+                        type="text"
+                        placeholder="Example: A Light in the Attic"
+                        required
+                    >
+                    <button type="submit">Get Recommendations</button>
+                </div>
+            </form>
+
+            <p id="status" class="status">Enter a title to begin.</p>
+
+            <section class="results">
+                <h2>Recommendations</h2>
+                <div id="results-list" class="results-grid"></div>
+            </section>
+        </section>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
